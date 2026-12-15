@@ -1,0 +1,154 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Mariana Patricia Miranda Martín" />
+    <meta name="description" content="Documento ayuda del proyecto LaVuelta2026" />
+   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="icon" href="multimedia/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1>
+            <a href="index.html" title="Página de inicio">LaVuelta2026</a>
+        </h1> 
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio">Inicio</a>
+            <a href="ciclista.html" title="Información ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información equipo">Equipo</a>
+            <a href="etapa.html" title="Información etapa">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica">Meteorología</a>
+            <a href="clasificaciones.php" title="Información clasificación">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos">Juegos</a>
+            <a href="ayuda.html" title="Ayuda" aria-current="page">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        
+        <a href="php/admin.php" title="Acceso a la administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li> <a href="index.html">Inicio</a> </li> 
+            <li>>></li>
+            <li> <a href="ayuda.html">Ayuda</a> </li>   
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Ayuda</h2>
+
+        <section>
+            <h3>Ayuda</h3>
+
+            <p>
+                Página destinada a ayudar al usuario a navegar por el sitio web LaVuelta2026, incluyendo una descripción
+                y guía de cada una de las secciones de navegación disponibles en el proyecto.
+            </p>
+        </section>
+
+        <section>
+            <h3>Inicio</h3>
+
+            <p>
+                Página principal con un carrusel de cinco fotografías de La Vuelta obtenidas de Flickr (cambian cada 3 segundos) y una sección de noticias sobre la carrera y el equipo, obtenidas de TheNewsApi, con titular, entradilla y enlace a la fuente.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+
+            <p>
+                Sección dedicada al ciclista asignado (Hannes Wilksch), que incluye sus datos personales, 
+                su historial de equipos, una tabla con los datos de su temporada, 
+                fotografía adaptativa mediante el elemento picture y contenido multimedia 
+                (vídeo de presentación del equipo en formatos MP4 y WebM, 
+                así como un archivo de audio con la historia del equipo).
+            </p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+
+            <p>
+                Sección dedicada al equipo del ciclista (Tudor Pro Cycling Team/SUI), 
+                la cual incorpora un esqueleto temporal estructurado mediante tarjetas informativas 
+                (elementos article) con la alineación de corredores del equipo.
+            </p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+
+            <p>
+                Permite cargar el archivo XML de la etapa 5 y muestra el título, los datos generales, las referencias, las clasificaciones, el contenido multimedia, el gráfico de altimetría y un mapa dinámico (Leaflet) con el recorrido leído del archivo KML. Los mapas externos pueden producir avisos de validación HTML y accesibilidad que no se pueden corregir.
+            </p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+
+            <p>
+                Muestra el tiempo actual en la zona de salida de la etapa 5 (Falset), obtenido de OpenWeatherMap en formato XML: temperatura, sensación térmica, humedad, presión, viento y horas de salida y puesta del sol.
+            </p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+
+            <p>
+                Sección informativa para consultar las clasificaciones generales, por puntos, 
+                de la montaña y por equipos de la competición.
+            </p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+
+            <p>
+                Sección interactiva que contiene el juego «¿Conoces la etapa?», 
+                consistente en un cuestionario de 10 preguntas y campos de formulario sobre 
+                la Etapa 5 de La Vuelta 2026 (Falset-Costa Daurada a Roquetes - Terres de l'Ebre). 
+                Permite al usuario poner a prueba sus conocimientos seleccionando el número, fecha, 
+                lugar de salida y meta, tipo de etapa, hitos presentes, dureza, longitud, 
+                desnivel acumulado, una descripción breve y los datos del usuario.
+            </p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Mariana Patricia Miranda Martín</p>
+        <address>
+            <a href="mailto:uo307423@uniovi.es" title="Enviar correo a Mariana Patricia Miranda Martín">uo307423@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

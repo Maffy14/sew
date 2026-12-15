@@ -1,0 +1,101 @@
+/* ******************************************************/
+/*             LaVuelta2026                             */
+/*          Estilos generales                           */
+/* ******************************************************/
+/*    DATOS ESTUDIANTE                                  */
+/* -----------------------------------------------------*/
+/*  Nombre y Apellidos: Mariana patricia Miranda Martín */
+/*  Correo electrónico (uniovi): uo307423@uniovi.es     */
+/*  Grupo de laboratorio: L-09                          */
+/* ******************************************************/
+
+/* ==========================================================================
+   ESTUDIO DE GAMA CROMÁTICA Y CONTRASTE (WCAG 2.1 - NIVEL AAA)
+   - Color principal (Marrón Oscuro): #51482B
+     * Contraste con blanco (#FFFFFF): 9.81:1 (Cumple AAA)
+     * Contraste con secundario (#FBEBEB): 9.01:1 (Cumple AAA)
+   - Color secundario (Rosa Pálido): #FBEBEB
+     * Contraste con negro (#000000): 18.67:1 (Cumple AAA)
+   - Color Blanco: #FFFFFF
+   - Color Negro: #000000
+   ========================================================================== */
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #51482B;
+    --color-secundario: #FBEBEB;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 001 */
+body {
+    font-family: Verdana, Geneva, Arial, sans-serif;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 001, 001 */
+header, footer {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+}
+
+/* Especificidad: 002, 002 */
+header a, footer a {
+    /* ADVERTENCIA: color de fondo heredado de header y footer --color-principal */
+    color: var(--color-secundario);
+    text-decoration-line: none;
+}
+
+/* Especificidad: 012 */
+nav a[aria-current="page"]{
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    font-weight: bold;
+}
+
+/* Especificidad: 012 */
+nav[aria-label="migas"] ol {
+    font-size: 0.8em;
+    list-style-type: none;
+    margin: 0.5em 0;
+    padding: 0 2.5em;
+}
+
+/* Especificidad: 012 */
+nav[aria-label="migas"] li {
+    display: inline list-item;
+}
+
+/* Especificidad: 022 */
+nav[aria-label="migas"] li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 001 */
+h2, h3, h4 {
+    color: var(--color-principal);
+}
+
+/* Especificidad: 001 */
+section {
+    background-color: var(--color-secundario);
+    color: var(--color-negro);
+    padding: 1em;
+    margin-bottom: 1em;
+    border-radius: 0.3em;
+}
+
+/* Especificidad: 001 */
+article {
+    background-color: var(--color-blanco);
+    border: 0.1em solid var(--color-principal);
+    padding: 1em;
+}
+
+/* Especificidad: 001, 001 */
+img, video {
+    max-width: 100%;
+    height: auto;
+}

@@ -1,0 +1,68 @@
+<!ELEMENT etapa  (nombreEtapa, numEtapa, longitudEtapa, fechaEtapa, 
+    tiempoGanador, velocidadMediaGanador, desnivelEtapa, ciudadComienzo, ciudadFinal,
+    tipoEtapa, lugarSalida, lugarMeta, hitos, puntosAnonimos, 
+    tresPrimerosEtapa, tresPrimerosGeneral, tresPrimerosEquiposEtapa, 
+    referencias, galeria)>
+
+<!ELEMENT nombreEtapa (#PCDATA)>
+<!ELEMENT numEtapa (#PCDATA)>
+<!ELEMENT fechaEtapa (#PCDATA)>
+<!ELEMENT longitudEtapa (#PCDATA)>
+<!ELEMENT tiempoGanador (horas, minutos, segundos)>
+<!ELEMENT velocidadMediaGanador (#PCDATA)>
+<!ELEMENT desnivelEtapa (#PCDATA)>
+<!ELEMENT ciudadComienzo (#PCDATA)>
+<!ELEMENT ciudadFinal (#PCDATA)>
+<!ELEMENT tipoEtapa (#PCDATA)>
+<!ELEMENT lugarSalida (longitud, latitud, altitud)>
+<!ELEMENT lugarMeta (longitud, latitud, altitud)>
+<!ELEMENT hitos (puertos?, sprintIntermedio?)>
+<!ELEMENT puntosAnonimos (puntoAnonimo*)>
+<!ELEMENT tresPrimerosEtapa (primerCiclista, segundoCiclista, tercerCiclista)>
+<!ELEMENT tresPrimerosGeneral (primerCiclista, segundoCiclista, tercerCiclista)>
+<!ELEMENT tresPrimerosEquiposEtapa (primerEquipo, segundoEquipo, tercerEquipo)>
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT galeria (fotos, videos, podcasts)>
+
+<!ELEMENT primerCiclista (nombreCiclista, diferenciaTiempoPrimeroSacaAlSegundo?, diferenciaTiempoPrimeroSacaAlTercero?)>
+<!ELEMENT segundoCiclista (nombreCiclista, diferenciaTiempoRespectoPrimero?)>
+<!ELEMENT tercerCiclista (nombreCiclista, diferenciaTiempoRespectoPrimero?)>
+<!ELEMENT primerEquipo (nombreEquipo, diferenciaTiempoPrimeroSacaAlSegundo?, diferenciaTiempoPrimeroSacaAlTercero?)>
+<!ELEMENT segundoEquipo (nombreEquipo, diferenciaTiempoRespectoPrimero?)>
+<!ELEMENT tercerEquipo (nombreEquipo, diferenciaTiempoRespectoPrimero?)>
+<!ELEMENT puertos (puerto*)>
+<!ELEMENT puerto (tipo, longitud, latitud, altitud, distanciaDesdeSalida)>
+<!ELEMENT sprintIntermedio (longitud, latitud, altitud, distanciaDesdeSalida)>
+<!ELEMENT puntoAnonimo (numPuntoAnonimo, longitud, latitud, altitud, distanciaDesdeSalida)>
+
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT altitud (#PCDATA)>
+<!ELEMENT distanciaDesdeSalida (#PCDATA)>
+<!ELEMENT diferenciaTiempoPrimeroSacaAlSegundo (minutos, segundos)>
+<!ELEMENT diferenciaTiempoPrimeroSacaAlTercero (minutos, segundos)>
+<!ELEMENT diferenciaTiempoRespectoPrimero (minutos, segundos)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT foto (#PCDATA)>
+<!ELEMENT video (#PCDATA)>
+<!ELEMENT podcast (#PCDATA)>
+<!ELEMENT fotos (foto+)>
+<!ELEMENT videos (video+)>
+<!ELEMENT podcasts (podcast+)>
+<!ELEMENT horas (#PCDATA)>
+<!ELEMENT minutos (#PCDATA)>
+<!ELEMENT segundos (#PCDATA)>
+<!ELEMENT numPuntoAnonimo (#PCDATA)>
+<!ELEMENT nombreCiclista (#PCDATA)>
+<!ELEMENT nombreEquipo (#PCDATA)>
+
+
+<!ATTLIST longitudEtapa unidades CDATA #REQUIRED>
+<!ATTLIST velocidadMediaGanador unidades CDATA #REQUIRED>
+<!ATTLIST longitud unidades CDATA #REQUIRED>
+<!ATTLIST latitud unidades CDATA #REQUIRED>
+<!ATTLIST altitud unidades CDATA #REQUIRED>
+<!ATTLIST desnivelEtapa unidades CDATA #REQUIRED>
+<!ATTLIST distanciaDesdeSalida unidades CDATA #REQUIRED>
+<!ATTLIST sprintIntermedio esBonificado CDATA #REQUIRED>

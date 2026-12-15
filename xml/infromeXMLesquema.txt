@@ -1,0 +1,152 @@
+python 3.14.4!!!
+
+Cambios de codificación
+encoding="Windows-1252" -> encoding="UTF-8"
+
+Cambios de tipos de datos
+
+numEtapa xs:string -> xs:unsignedInt
+fechaEtapa xs:string -> xs:date
+longitudEtapa xs:string -> floatPositivo
+desnivelEtapa xs:string -> xs:unsignedInt
+velocidadMediaGanador xs:string -> floatPositivo
+longitud xs:string -> floatPositivo
+altitud xs:string -> xs:float
+latitud xs:string -> floatPositivo
+distanciaDesdeSalida xs:string -> floatPositivo
+
+tiempoGanadortiempoGanador (horas, minutos, segundos) [horas xs:string, minutos xs:string, segundos xs:string] -> xs:duration
+diferenciaTiempoPrimeroSacaAlSegundo (minutos, segundos) [minutos xs:string, segundos xs:string] -> xs:duration
+diferenciaTiempoPrimeroSacaAlTercero (minutos, segundos)
+diferenciaTiempoRespectoPrimero (minutos, segundos)
+
+<xs:simpleType name="floatPositivo">
+<xs:restriction base="xs:float">
+<xs:minInclusive value="0.0"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+
+tipoEtapa xs:string -> <xs:element name="tipoEtapa">
+		<xs:simpleType>
+			<xs:restriction base="xs:string">
+				<xs:enumeration value="llana"/>
+				<xs:enumeration value="montaña"/>
+				<xs:enumeration value="contrarreloj individual"/>
+				<xs:enumeration value="contrarreloj por equipos o media montaña"/>
+			</xs:restriction>
+		</xs:simpleType>
+	</xs:element>
+
+
+tipoPuerto xs:string ->
+
+<xs:element name="tipoPuerto">
+		<xs:simpleType>
+			<xs:restriction base="xs:string">
+				<xs:enumeration value="1ª categoría"/>
+				<xs:enumeration value="2ª categoría"/>
+				<xs:enumeration value="3ª categoría"/>
+				<xs:enumeration value="categoría especial"/>
+			</xs:restriction>
+		</xs:simpleType>
+	</xs:element>
+
+esBonificado xs:string -> xs:boolean
+
+Cambios de rangos y restricciones introducidas
+
+referencias minOccurs="1" maxOccurs="unbounded" -> minOccurs="3" maxOccurs="unbounded"
+fotos minOccurs="1" maxOccurs="unbounded" -> minOccurs="1" maxOccurs="5"
+videos minOccurs="1" maxOccurs="unbounded" -> minOccurs="1" maxOccurs="3"
+podcasts minOccurs="1" maxOccurs="unbounded" -> minOccurs="1" maxOccurs="3"
+
+puntosAnonimos
+
+
+------------------ GEMINI -------------
+
+================================================================================
+INFORME DE MIGRACIÓN Y MEJORA DEL ESQUEMA: DTD A XML SCHEMA (XSD)
+Asignatura: Software y Estándares para la Web
+Proyecto: LaVuelta2026 - Etapa 5 (Falset-Costa Daurada a Roquetes-Tierres de L'Ebre)
+================================================================================
+
+1. CAMBIOS EN LA CODIFICACIÓN Y CABECERA XML
+--------------------------------------------------------------------------------
+- Cambio de codificación global: De Windows-1252 a UTF-8.
+- Asociación de Esquema: Se sustituye la declaración <!DOCTYPE etapa SYSTEM "etapa.dtd">
+  por los atributos de espacio de nombres en la etiqueta raíz <etapa>:
+  xmlns="http://tempuri.org/etapa"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://tempuri.org/etapa etapa.xsd"
+
+2. TIPOS DE DATOS Y RESTRICCIONES REFINADAS
+--------------------------------------------------------------------------------
+En la DTD todos los datos simples eran #PCDATA (equivalente a xs:string). En XSD se 
+aplica tipado fuerte:
+
+A) Tipos Numéricos y Geográficos:
+   - numEtapa: xs:string -> xs:unsignedInt
+   - desnivelEtapa: xs:string -> xs:unsignedInt
+   - altitud: xs:string -> xs:float (admite altitudes bajo el nivel del mar)
+   - longitudEtapa, velocidadMediaGanador, distanciaDesdeSalida, longitud, latitud:
+     xs:string -> floatPositivo (tipo derivado de xs:float con minInclusive = 0.0)
+
+B) Fechas y Tiempos:
+   - fechaEtapa: xs:string (texto libre) -> xs:date (formato ISO YYYY-MM-DD)
+   - Tiempos y Diferencias de Tiempo:
+     Las estructuras compuestas de la DTD basadas en subelementos (<horas>, <minutos>, 
+     <segundos>) se simplifican mediante el tipo estándar ISO 8601 xs:duration:
+     * tiempoGanador: (horas, minutos, segundos) -> xs:duration (p. ej., PT3H47M2S)
+     * diferenciaTiempoPrimeroSacaAlSegundo: (minutos, segundos) -> xs:duration
+     * diferenciaTiempoPrimeroSacaAlTercero: (minutos, segundos) -> xs:duration
+     * diferenciaTiempoRespectoPrimero: (minutos, segundos) -> xs:duration
+
+C) Enumeraciones y Restricciones de Dominio:
+   - tipoEtapa: Restringido mediante xs:enumeration a los valores permitidos en el enunciado:
+     * "llana"
+     * "montaña"
+     * "contrarreloj individual"
+     * "contrarreloj por equipos o media montaña"
+   - tipoPuerto: Restringido mediante xs:enumeration a:
+     * "1ª categoría"
+     * "2ª categoría"
+     * "3ª categoría"
+     * "categoría especial"
+     (Nota: El elemento renombrado pasa de <tipo> en la DTD a <tipoPuerto> en XSD).
+
+D) Atributos y Booleans:
+   - esBonificado: xs:string -> xs:boolean (valores permitidos: "true", "false", "1", "0").
+   - Atributos de unidades: Se explicita la obligatoriedad (use="required") en los elementos
+     longitudEtapa, velocidadMediaGanador, desnivelEtapa, longitud, latitud, altitud y 
+     distanciaDesdeSalida.
+
+3. RESTRICCIONES DE CARDINALIDAD Y OCURRENCIAS (minOccurs / maxOccurs)
+--------------------------------------------------------------------------------
+Las limitaciones de la DTD (+, *, ?) se acotan con precisión según los requisitos
+del proyecto:
+
+- referencias:
+  * DTD: (referencia+) -> mínimo 1.
+  * XSD: minOccurs="3" maxOccurs="unbounded" (cumple el requisito de mínimo 3 referencias).
+
+- galeria / fotos:
+  * DTD: (foto+) -> mínimo 1.
+  * XSD: minOccurs="1" maxOccurs="5" (cumple el rango especificado de 1 a 5 fotos).
+
+- galeria / videos:
+  * DTD: (video+) -> mínimo 1.
+  * XSD: minOccurs="1" maxOccurs="3" (cumple el rango especificado de 1 a 3 vídeos).
+
+- galeria / podcasts:
+  * DTD: (podcast+) -> mínimo 1.
+  * XSD: minOccurs="1" maxOccurs="3" (cumple el rango especificado de 1 a 3 podcasts).
+
+- puntosAnonimos:
+  * DTD: (puntoAnonimo*) -> 0 o más.
+  * XSD: Se mantiene la estructura mediante minOccurs="0" maxOccurs="unbounded" dentro 
+    de la secuencia del contenedor <puntosAnonimos>.
+
+================================================================================

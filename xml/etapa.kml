@@ -1,0 +1,275 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Style id="salida_meta">
+      <IconStyle>
+        <scale>0.7</scale>
+        <color>ff0000ff</color>
+      </IconStyle>
+    </Style>
+    <Style id="puerto">
+      <IconStyle>
+        <scale>0.7</scale>
+        <color>ff00ff00</color>
+      </IconStyle>
+    </Style>
+    <Style id="sprint">
+      <IconStyle>
+        <scale>0.7</scale>
+        <color>ffff0000</color>
+      </IconStyle>
+    </Style>
+    <Style id="punto_anonimo">
+      <IconStyle>
+        <scale>0.5</scale>
+        <color>ff00ffff</color>
+      </IconStyle>
+    </Style>
+    <Style id="linea_etapa">
+      <LineStyle>
+        <color>ff0000ff</color>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>Salida</name>
+      <styleUrl>#salida_meta</styleUrl>
+      <Point>
+        <coordinates>0.791419,41.121383,270.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta</name>
+      <styleUrl>#salida_meta</styleUrl>
+      <Point>
+        <coordinates>0.5026,40.8216,18.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3ª categoría</name>
+      <styleUrl>#puerto</styleUrl>
+      <Point>
+        <coordinates>0.4014,40.9220,381.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sprint Intermedio</name>
+      <styleUrl>#sprint</styleUrl>
+      <Point>
+        <coordinates>0.511080,40.906832,15.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.752140,41.116550,232.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.682770,41.107770,138.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.663060,41.067740,28.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.614700,41.032120,30.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.622300,40.992670,138.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.652770,40.940890,197.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.679380,40.887610,238.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.720120,40.861720,135.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.700160,40.808980,9.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.696840,40.761990,-1.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.719280,40.716050,2.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.649020,40.709800,-1.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.579550,40.712800,13.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.537070,40.757730,2.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.500720,40.799590,5.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.526220,40.844060,8.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.497480,40.895890,10.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.500570,40.929580,155.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.513850,40.964620,15.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.504720,41.007650,193.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.459360,40.990040,129.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.448640,40.949390,211.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.413810,40.925010,229.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.483500,40.914500,59.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#punto_anonimo</styleUrl>
+      <Point>
+        <coordinates>0.508040,40.862210,17.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa</name>
+      <styleUrl>#linea_etapa</styleUrl>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <coordinates>0.752140,41.116550,232.0
+0.682770,41.107770,138.0
+0.663060,41.067740,28.0
+0.614700,41.032120,30.0
+0.622300,40.992670,138.0
+0.652770,40.940890,197.0
+0.679380,40.887610,238.0
+0.720120,40.861720,135.0
+0.700160,40.808980,9.0
+0.696840,40.761990,-1.0
+0.719280,40.716050,2.0
+0.649020,40.709800,-1.0
+0.579550,40.712800,13.0
+0.537070,40.757730,2.0
+0.500720,40.799590,5.0
+0.526220,40.844060,8.0
+0.497480,40.895890,10.0
+0.500570,40.929580,155.0
+0.513850,40.964620,15.0
+0.504720,41.007650,193.0
+0.459360,40.990040,129.0
+0.448640,40.949390,211.0
+0.413810,40.925010,229.0
+0.483500,40.914500,59.0
+0.508040,40.862210,17.0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

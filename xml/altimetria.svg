@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="640" height="320" font-family="Arial, Helvetica, sans-serif">
+  <title>Altimetría de la etapa: Falset-Costa Daurada a Roquetes-Tierres de L'Ebre</title>
+  <rect width="960" height="480" fill="#ffffff" />
+  <line x1="170" y1="400.0" x2="860" y2="400.0" stroke="#dddddd" stroke-width="1" />
+  <text x="162.0" y="404.0" font-size="13" font-weight="normal" text-anchor="end" fill="#555">0</text>
+  <line x1="170" y1="356.0" x2="860" y2="356.0" stroke="#dddddd" stroke-width="1" />
+  <text x="162.0" y="360.0" font-size="13" font-weight="normal" text-anchor="end" fill="#555">200</text>
+  <line x1="170" y1="312.0" x2="860" y2="312.0" stroke="#dddddd" stroke-width="1" />
+  <text x="162.0" y="316.0" font-size="13" font-weight="normal" text-anchor="end" fill="#555">400</text>
+  <text x="162.0" y="300.0" font-size="13" font-weight="normal" text-anchor="end" fill="#555">m</text>
+  <line x1="170.0" y1="290" x2="170.0" y2="340.6" stroke="#999999" stroke-width="1" />
+  <line x1="230.9" y1="290" x2="230.9" y2="390.3" stroke="#999999" stroke-width="1" />
+  <line x1="367.1" y1="290" x2="367.1" y2="365.5" stroke="#999999" stroke-width="1" />
+  <line x1="402.1" y1="290" x2="402.1" y2="397.1" stroke="#999999" stroke-width="1" />
+  <line x1="451.5" y1="290" x2="451.5" y2="397.8" stroke="#999999" stroke-width="1" />
+  <line x1="503.7" y1="290" x2="503.7" y2="397.8" stroke="#999999" stroke-width="1" />
+  <line x1="573.3" y1="290" x2="573.3" y2="397.8" stroke="#999999" stroke-width="1" />
+  <line x1="626.7" y1="290" x2="626.7" y2="396.7" stroke="#999999" stroke-width="1" />
+  <line x1="675.3" y1="290" x2="675.3" y2="396.0" stroke="#999999" stroke-width="1" />
+  <line x1="760.9" y1="290" x2="760.9" y2="316.2" stroke="#999999" stroke-width="1" />
+  <line x1="860.0" y1="290" x2="860.0" y2="396.0" stroke="#999999" stroke-width="1" />
+  <polyline points="170.0,400.0 170.0,340.6 196.5,349.0 222.4,369.6 230.9,390.3 248.6,393.8 274.7,393.4 300.9,369.6 327.1,356.7 353.3,347.6 367.1,365.5 379.6,370.3 402.1,397.1 405.7,398.0 432.0,400.2 451.5,397.8 458.1,399.6 484.9,400.2 503.7,397.8 510.5,397.1 536.6,399.6 563.0,398.9 573.3,397.8 589.2,398.2 615.3,397.8 626.7,396.7 641.5,365.9 667.8,396.7 675.3,396.0 694.4,357.5 720.4,371.6 746.3,353.6 760.9,316.2 772.5,349.6 798.7,387.0 824.9,396.3 860.0,396.0 860.0,400.0 170.0,400.0" fill="#c0391b" stroke="#8f2a12" stroke-width="1.5" stroke-linejoin="round" />
+  <line x1="170" y1="400" x2="860" y2="400" stroke="#333333" stroke-width="1.5" />
+  <line x1="170.0" y1="400" x2="170.0" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="170.0" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">0</text>
+  <line x1="249.6" y1="400" x2="249.6" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="249.6" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">20</text>
+  <line x1="329.3" y1="400" x2="329.3" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="329.3" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">40</text>
+  <line x1="408.9" y1="400" x2="408.9" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="408.9" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">60</text>
+  <line x1="488.5" y1="400" x2="488.5" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="488.5" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">80</text>
+  <line x1="568.2" y1="400" x2="568.2" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="568.2" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">100</text>
+  <line x1="647.8" y1="400" x2="647.8" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="647.8" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">120</text>
+  <line x1="727.4" y1="400" x2="727.4" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="727.4" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">140</text>
+  <line x1="807.0" y1="400" x2="807.0" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="807.0" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">160</text>
+  <line x1="860.0" y1="400" x2="860.0" y2="406" stroke="#333333" stroke-width="1.5" />
+  <text x="860.0" y="420.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">173,3</text>
+  <text x="888.0" y="420.0" font-size="14" font-weight="normal" text-anchor="start" fill="#555">km</text>
+  <g transform="translate(170.0 260.0)">
+    <path d="M-13 0 H13 V17 Q13 25 0 30 Q-13 25 -13 17 Z" fill="#4fb3e0" stroke="#ffffff" stroke-width="1.5" />
+    <text x="0" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">S</text>
+  </g>
+  <text transform="translate(226.9 284.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">Móra la Nova</tspan>
+    <tspan> / 44 m</tspan>
+  </text>
+  <text transform="translate(363.1 284.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">El Perelló</tspan>
+    <tspan> / 157 m</tspan>
+  </text>
+  <text transform="translate(398.1 284.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">L'Ampolla</tspan>
+    <tspan> / 13 m</tspan>
+  </text>
+  <text transform="translate(447.5 284.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">Deltebre</tspan>
+    <tspan> / 10 m</tspan>
+  </text>
+  <text transform="translate(499.7 284.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">Amposta</tspan>
+    <tspan> / 10 m</tspan>
+  </text>
+  <text transform="translate(569.3 284.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">Tortosa</tspan>
+    <tspan> / 10 m</tspan>
+  </text>
+  <g transform="translate(626.7 260.0)">
+    <path d="M-13 0 H13 V17 Q13 25 0 30 Q-13 25 -13 17 Z" fill="#dde58a" stroke="#ffffff" stroke-width="1.5" />
+    <text x="0" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#222222">SP</text>
+  </g>
+  <g transform="translate(626.7 228.0)">
+    <path d="M-13 0 H13 V17 Q13 25 0 30 Q-13 25 -13 17 Z" fill="#a3b36b" stroke="#ffffff" stroke-width="1.5" />
+    <text x="0" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">B</text>
+  </g>
+  <text transform="translate(622.7 220.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">Tivenys</tspan>
+    <tspan> / 15 m</tspan>
+  </text>
+  <text transform="translate(671.3 284.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">Benifallet</tspan>
+    <tspan> / 18 m</tspan>
+  </text>
+  <g transform="translate(760.9 260.0)">
+    <path d="M-13 0 H13 V17 Q13 25 0 30 Q-13 25 -13 17 Z" fill="#b06fb0" stroke="#ffffff" stroke-width="1.5" />
+    <text x="0" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">3</text>
+  </g>
+  <text transform="translate(756.9 252.0) rotate(-90)" font-size="17" fill="#222">
+    <tspan font-weight="bold">Puerto de Paüls</tspan>
+    <tspan> / 381 m</tspan>
+  </text>
+  <g transform="translate(860.0 260.0)">
+    <path d="M-13 0 H13 V17 Q13 25 0 30 Q-13 25 -13 17 Z" fill="#d9402a" stroke="#ffffff" stroke-width="1.5" />
+    <rect x="-13.00" y="0" width="4.33" height="4" fill="#ffffff" />
+    <rect x="-4.33" y="0" width="4.33" height="4" fill="#ffffff" />
+    <rect x="4.33" y="0" width="4.33" height="4" fill="#ffffff" />
+    <rect x="-8.67" y="4" width="4.33" height="4" fill="#ffffff" />
+    <rect x="0.00" y="4" width="4.33" height="4" fill="#ffffff" />
+    <rect x="8.67" y="4" width="4.33" height="4" fill="#ffffff" />
+    <text x="0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">M</text>
+  </g>
+  <text transform="translate(82.0 390.0) rotate(-90)" font-size="18" fill="#222">
+    <tspan font-weight="bold">FALSET.</tspan>
+  </text>
+  <text transform="translate(104.0 390.0) rotate(-90)" font-size="18" fill="#222">
+    <tspan font-weight="bold">COSTA DAURADA</tspan>
+    <tspan> / 270 m</tspan>
+  </text>
+  <text transform="translate(886.0 390.0) rotate(-90)" font-size="18" fill="#222">
+    <tspan font-weight="bold">ROQUETES.</tspan>
+  </text>
+  <text transform="translate(908.0 390.0) rotate(-90)" font-size="18" fill="#222">
+    <tspan font-weight="bold">TIERRES DE L'EBRE</tspan>
+    <tspan> / 18 m</tspan>
+  </text>
+  <text x="480" y="458" text-anchor="middle" font-size="24" fill="#222">
+    <tspan font-weight="bold">Desnivel positivo: </tspan>
+    <tspan>1.662 m</tspan>
+  </text>
+</svg>

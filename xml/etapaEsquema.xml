@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<etapa xmlns="http://tempuri.org/etapa"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://tempuri.org/etapa etapa.xsd">
+
+    <nombreEtapa>Falset-Costa Daurada a Roquetes - Tierres de L'Ebre</nombreEtapa>
+
+    <numEtapa>5</numEtapa>
+
+    <longitudEtapa unidades="km">173.3</longitudEtapa>
+
+    <fechaEtapa>2026-08-26</fechaEtapa>
+
+    <tiempoGanador>PT3H47M2S</tiempoGanador>
+
+    <velocidadMediaGanador unidades="km/h">45.825</velocidadMediaGanador>
+
+    <desnivelEtapa unidades="m">1662</desnivelEtapa>
+
+    <ciudadComienzo>Falset-Costa Daurada</ciudadComienzo>
+
+    <ciudadFinal>Roquetes-Tierres de L'Ebre</ciudadFinal>
+
+    <tipoEtapa>llana</tipoEtapa>
+
+    <lugarSalida>
+        <longitud unidades="grados">0.791419</longitud>
+        <latitud unidades="grados">41.121383</latitud>
+        <altitud unidades="m">270.0</altitud>
+    </lugarSalida>
+
+    <lugarMeta>
+        <longitud unidades="grados">0.5026</longitud>
+        <latitud unidades="grados">40.8216</latitud>
+        <altitud unidades="m">18.0</altitud>
+    </lugarMeta>
+
+    <hitos>
+
+        <puertos>
+            <puerto esBonificado="false">
+                <tipoPuerto>3ª categoría</tipoPuerto>
+                <longitud unidades="grados">0.4014</longitud>
+                <latitud unidades="grados">40.9220</latitud>
+                <altitud unidades="m">381.0</altitud>
+                <distanciaDesdeSalida unidades="km">148.4</distanciaDesdeSalida>
+            </puerto>
+        </puertos>
+
+        <sprintIntermedio esBonificado="false">
+            <longitud unidades="grados">0.511080</longitud>
+            <latitud unidades="grados">40.906832</latitud>
+            <altitud unidades="m">15.0</altitud>
+            <distanciaDesdeSalida unidades="km">114.7</distanciaDesdeSalida>
+        </sprintIntermedio>
+
+    </hitos>
+
+    <puntosAnonimos>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>1</numPuntoAnonimo>
+            <longitud unidades="grados">0.752140</longitud>
+            <latitud unidades="grados">41.116550</latitud>
+            <altitud unidades="m">232.0</altitud>
+            <distanciaDesdeSalida unidades="km">6.645</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>2</numPuntoAnonimo>
+            <longitud unidades="grados">0.682770</longitud>
+            <latitud unidades="grados">41.107770</latitud>
+            <altitud unidades="m">138.0</altitud>
+            <distanciaDesdeSalida unidades="km">13.155</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>3</numPuntoAnonimo>
+            <longitud unidades="grados">0.663060</longitud>
+            <latitud unidades="grados">41.067740</latitud>
+            <altitud unidades="m">28.0</altitud>
+            <distanciaDesdeSalida unidades="km">19.736</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>4</numPuntoAnonimo>
+            <longitud unidades="grados">0.614700</longitud>
+            <latitud unidades="grados">41.032120</latitud>
+            <altitud unidades="m">30.0</altitud>
+            <distanciaDesdeSalida unidades="km">26.304</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>5</numPuntoAnonimo>
+            <longitud unidades="grados">0.622300</longitud>
+            <latitud unidades="grados">40.992670</latitud>
+            <altitud unidades="m">138.0</altitud>
+            <distanciaDesdeSalida unidades="km">32.884</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>6</numPuntoAnonimo>
+            <longitud unidades="grados">0.652770</longitud>
+            <latitud unidades="grados">40.940890</latitud>
+            <altitud unidades="m">197.0</altitud>
+            <distanciaDesdeSalida unidades="km">39.466</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>7</numPuntoAnonimo>
+            <longitud unidades="grados">0.679380</longitud>
+            <latitud unidades="grados">40.887610</latitud>
+            <altitud unidades="m">238.0</altitud>
+            <distanciaDesdeSalida unidades="km">46.047</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>8</numPuntoAnonimo>
+            <longitud unidades="grados">0.720120</longitud>
+            <latitud unidades="grados">40.861720</latitud>
+            <altitud unidades="m">135.0</altitud>
+            <distanciaDesdeSalida unidades="km">52.652</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>9</numPuntoAnonimo>
+            <longitud unidades="grados">0.700160</longitud>
+            <latitud unidades="grados">40.808980</latitud>
+            <altitud unidades="m">9.0</altitud>
+            <distanciaDesdeSalida unidades="km">59.202</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>10</numPuntoAnonimo>
+            <longitud unidades="grados">0.696840</longitud>
+            <latitud unidades="grados">40.761990</latitud>
+            <altitud unidades="m">-1.0</altitud>
+            <distanciaDesdeSalida unidades="km">65.793</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>11</numPuntoAnonimo>
+            <longitud unidades="grados">0.719280</longitud>
+            <latitud unidades="grados">40.716050</latitud>
+            <altitud unidades="m">2.0</altitud>
+            <distanciaDesdeSalida unidades="km">72.365</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>12</numPuntoAnonimo>
+            <longitud unidades="grados">0.649020</longitud>
+            <latitud unidades="grados">40.709800</latitud>
+            <altitud unidades="m">-1.0</altitud>
+            <distanciaDesdeSalida unidades="km">79.095</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>13</numPuntoAnonimo>
+            <longitud unidades="grados">0.579550</longitud>
+            <latitud unidades="grados">40.712800</latitud>
+            <altitud unidades="m">13.0</altitud>
+            <distanciaDesdeSalida unidades="km">85.520</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>14</numPuntoAnonimo>
+            <longitud unidades="grados">0.537070</longitud>
+            <latitud unidades="grados">40.757730</latitud>
+            <altitud unidades="m">2.0</altitud>
+            <distanciaDesdeSalida unidades="km">92.080</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>15</numPuntoAnonimo>
+            <longitud unidades="grados">0.500720</longitud>
+            <latitud unidades="grados">40.799590</latitud>
+            <altitud unidades="m">5.0</altitud>
+            <distanciaDesdeSalida unidades="km">98.716</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>16</numPuntoAnonimo>
+            <longitud unidades="grados">0.526220</longitud>
+            <latitud unidades="grados">40.844060</latitud>
+            <altitud unidades="m">8.0</altitud>
+            <distanciaDesdeSalida unidades="km">105.291</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>17</numPuntoAnonimo>
+            <longitud unidades="grados">0.497480</longitud>
+            <latitud unidades="grados">40.895890</latitud>
+            <altitud unidades="m">10.0</altitud>
+            <distanciaDesdeSalida unidades="km">111.846</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>18</numPuntoAnonimo>
+            <longitud unidades="grados">0.500570</longitud>
+            <latitud unidades="grados">40.929580</latitud>
+            <altitud unidades="m">155.0</altitud>
+            <distanciaDesdeSalida unidades="km">118.423</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>19</numPuntoAnonimo>
+            <longitud unidades="grados">0.513850</longitud>
+            <latitud unidades="grados">40.964620</latitud>
+            <altitud unidades="m">15.0</altitud>
+            <distanciaDesdeSalida unidades="km">125.020</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>20</numPuntoAnonimo>
+            <longitud unidades="grados">0.504720</longitud>
+            <latitud unidades="grados">41.007650</latitud>
+            <altitud unidades="m">193.0</altitud>
+            <distanciaDesdeSalida unidades="km">131.715</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>21</numPuntoAnonimo>
+            <longitud unidades="grados">0.459360</longitud>
+            <latitud unidades="grados">40.990040</latitud>
+            <altitud unidades="m">129.0</altitud>
+            <distanciaDesdeSalida unidades="km">138.228</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>22</numPuntoAnonimo>
+            <longitud unidades="grados">0.448640</longitud>
+            <latitud unidades="grados">40.949390</latitud>
+            <altitud unidades="m">211.0</altitud>
+            <distanciaDesdeSalida unidades="km">144.737</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>23</numPuntoAnonimo>
+            <longitud unidades="grados">0.413810</longitud>
+            <latitud unidades="grados">40.925010</latitud>
+            <altitud unidades="m">229.0</altitud>
+            <distanciaDesdeSalida unidades="km">151.330</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>24</numPuntoAnonimo>
+            <longitud unidades="grados">0.483500</longitud>
+            <latitud unidades="grados">40.914500</latitud>
+            <altitud unidades="m">59.0</altitud>
+            <distanciaDesdeSalida unidades="km">157.899</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+        <puntoAnonimo>
+            <numPuntoAnonimo>25</numPuntoAnonimo>
+            <longitud unidades="grados">0.508040</longitud>
+            <latitud unidades="grados">40.862210</latitud>
+            <altitud unidades="m">17.0</altitud>
+            <distanciaDesdeSalida unidades="km">164.480</distanciaDesdeSalida>
+        </puntoAnonimo>
+
+    </puntosAnonimos>
+    
+    <tresPrimerosEtapa>
+        <primerCiclista>
+            <nombreCiclista>Matthew Brennan</nombreCiclista>
+            <diferenciaTiempoPrimeroSacaAlSegundo>PT0M0S</diferenciaTiempoPrimeroSacaAlSegundo>
+            <diferenciaTiempoPrimeroSacaAlTercero>PT0M0S</diferenciaTiempoPrimeroSacaAlTercero>
+        </primerCiclista>
+
+        <segundoCiclista>
+            <nombreCiclista>Jordi Meeus</nombreCiclista>
+            <diferenciaTiempoRespectoPrimero>PT0M0S</diferenciaTiempoRespectoPrimero>
+        </segundoCiclista>
+
+        <tercerCiclista>
+            <nombreCiclista>Vincenzo Albanese</nombreCiclista>
+            <diferenciaTiempoRespectoPrimero>PT0M0S</diferenciaTiempoRespectoPrimero>
+        </tercerCiclista>
+    </tresPrimerosEtapa>
+
+
+    <tresPrimerosGeneral>
+        <primerCiclista>
+            <nombreCiclista>Tadej Pogačar</nombreCiclista>
+        </primerCiclista>
+
+        <segundoCiclista>
+            <nombreCiclista>Primož Roglič</nombreCiclista>
+            <diferenciaTiempoRespectoPrimero>PT3M21S</diferenciaTiempoRespectoPrimero>
+        </segundoCiclista>
+
+        <tercerCiclista>
+            <nombreCiclista>Enric Mas</nombreCiclista>
+            <diferenciaTiempoRespectoPrimero>PT3M32S</diferenciaTiempoRespectoPrimero>
+        </tercerCiclista>
+    </tresPrimerosGeneral>
+
+
+    <tresPrimerosEquiposEtapa>
+        <primerEquipo>
+            <nombreEquipo>Team Visma | Lease a Bike</nombreEquipo>
+        </primerEquipo>
+
+        <segundoEquipo>
+            <nombreEquipo>XDS Astana Team</nombreEquipo>
+            <diferenciaTiempoRespectoPrimero>PT0M0S</diferenciaTiempoRespectoPrimero>
+        </segundoEquipo>
+
+        <tercerEquipo>
+            <nombreEquipo>Pinarello-Q36.5 Pro Cycling Team</nombreEquipo>
+            <diferenciaTiempoRespectoPrimero>PT0M0S</diferenciaTiempoRespectoPrimero>
+        </tercerEquipo>
+    </tresPrimerosEquiposEtapa>
+
+    <referencias>
+        <referencia>https://costadaurada.info/es/municipios/priorat/falset</referencia>
+        <referencia>https://terresdelebre.travel/es/municipios/roquetes</referencia>
+        <referencia>https://www.lavuelta.es/es/etapa-5</referencia>
+        <referencia>https://es.wikipedia.org/wiki/5.%C2%AA_etapa_de_la_Vuelta_a_Espa%C3%B1a_2026</referencia>
+    </referencias>
+
+    <galeria>
+        <fotos>
+            <foto>multimedia/laVuelta2026CarreteraConCiclistas.jpg</foto>
+            <foto>multimedia/laVuelta2026Finca.jpg</foto>
+            <foto>multimedia/laVuelta2026Ganador.jpg</foto>
+            <foto>multimedia/laVuelta2026LagoPaisaje.jpg</foto>
+        </fotos>
+        
+        <videos>
+            <video>multimedia/laVuelta2026LastKmStage5.mp4</video>
+            <video>multimedia/laVuelta2026Stage5RouteAndElevation.mp4</video>
+        </videos>
+
+        <podcasts>
+            <podcast>multimedia/lavuelta2026_etapa5.mp3</podcast>
+        </podcasts>
+    </galeria>
+
+</etapa>
